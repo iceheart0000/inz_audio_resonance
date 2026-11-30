@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Runtime / logs
+*.log
+
+# Local data / potentially sensitive assets
+SAMPLE/
+
+# Exclude all thesis/LaTeX content from GitHub
+thesis/
+
+# Exclude frontend templates if they should remain private
+templates/
+
+# Backup/temp images used during edits
+thesis/images/*_backup.png
+thesis/images/*_c1.png
+thesis/images/*_c2.png
+thesis/images/*_c3.png
+thesis/images/*_c4.png
+thesis/images/*_c5.png
+thesis/images/*_new.png
+thesis/images/*_toptest_*.png
