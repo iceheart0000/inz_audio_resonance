@@ -1,4 +1,4 @@
-# Intelligenty Korektor Rezonansów Audio
+# Aplikacja do automatycznej detekcji i tłumienia rezonansów w plikach WAV
 
 Aplikacja desktopowa do analizy i usuwania wąskopasmowych rezonansów z plików WAV.
 
@@ -6,17 +6,12 @@ Aplikacja desktopowa do analizy i usuwania wąskopasmowych rezonansów z plików
 
 - wczytywanie pliku WAV,
 - analiza widma w dziedzinie częstotliwości,
-- wykrywanie pików rezonansowych z progowaniem dynamicznym,
-- porównanie różnych okien FFT,
+- wykrywanie pików rezonansowych z progiem dynamicznym,
+- porównanie trybów okienkowania STFT,
 - filtracja notch IIR z kontrolą Q i tłumienia,
 - zapis wyniku do pliku WAV,
 - eksport wyników do CSV,
-- raport skuteczności filtrowania (RMS, redukcja procentowa).
-
-## Wymagania
-
-- Python 3.10+
-- pip
+- raport skuteczności filtrowania.
 
 ## Instalacja
 
@@ -27,12 +22,6 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Jeśli `requirements.txt` nie istnieje, zainstaluj ręcznie:
-
-```bash
-pip install flask numpy scipy soundfile pywebview pytest
-```
-
 ## Uruchomienie
 
 ```bash
@@ -40,8 +29,6 @@ cd /Users/jakub/Desktop/INZ
 source .venv/bin/activate
 python3 app.py
 ```
-
-Po uruchomieniu otworzy się okno aplikacji desktopowej z interfejsem webowym.
 
 ## Testy
 
@@ -52,13 +39,12 @@ pytest -q
 
 ## Struktura projektu
 
-- `app.py` — główny punkt wejścia aplikacji,
+- `app.py` — punkt wejścia aplikacji,
 - `dsp/analyzer.py` — analiza widma i wykrywanie pików,
 - `dsp/filter.py` — filtr notch IIR,
 - `static/` — zasoby frontendowe,
 - `templates/` — szablon interfejsu,
 - `tests/` — testy jednostkowe,
-- `thesis/` — praca dyplomowa w LaTeX.
 
 ## Uwagi
 
