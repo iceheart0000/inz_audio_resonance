@@ -16,7 +16,7 @@ Aplikacja desktopowa do analizy i usuwania wąskopasmowych rezonansów z plików
 ## Instalacja
 
 ```bash
-cd /Users/jakub/Desktop/INZ
+cd <lokalizacja_katalogu_projektu>
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ## Uruchomienie
 
 ```bash
-cd /Users/jakub/Desktop/INZ
+cd <lokalizacja_katalogu_projektu>
 source .venv/bin/activate
 python3 app.py
 ```
@@ -33,7 +33,7 @@ python3 app.py
 ## Testy
 
 ```bash
-cd /Users/jakub/Desktop/INZ
+cd <NAZWA_KATALOGU_PROJEKTU>
 pytest -q
 ```
 
