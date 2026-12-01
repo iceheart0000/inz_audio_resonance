@@ -7,8 +7,8 @@
 - wykrywanie pików rezonansowych z progiem dynamicznym,
 - porównanie trybów okienkowania STFT,
 - filtracja notch IIR z kontrolą tłumienia i Q,
-- zapis wyniku do pliku WAV,
-- zapis wyników do plików CSV,
+- zapis przefiltrowanego sygnału do pliku WAV,
+- zapis danych do pliku CSV,
 - raport filtrowania.
 
 ## Instalacja
