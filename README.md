@@ -43,9 +43,8 @@ pytest -q
 - `dsp/analyzer.py` — analiza widma i wykrywanie pików,
 - `dsp/filter.py` — filtr notch IIR,
 - `static/` — zasoby frontendowe,
-- `templates/` — szablon interfejsu,
-- `tests/` — testy jednostkowe,
-- `index.html` - szablon widoku użytkownika.
+- `templates/index.html` — szablon widoku użytkownika,
+- `tests/` — testy jednostkowe.
 
 
 Aplikacja jest zaprojektowana do pracy z plikami audio w formacie WAV i wspiera detekcję niepożądanych składowych częstotliwościowych z możliwością ręcznej korekty parametrów filtracji.
