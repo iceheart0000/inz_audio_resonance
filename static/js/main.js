@@ -47,12 +47,10 @@ document.addEventListener("DOMContentLoaded", () => {
     windowSelect.addEventListener("change", triggerAnalysis);
     hopSelect.addEventListener("change", triggerAnalysis);
 
-    // Czyszczenie tła dopasowane do nowego CSS
     ctx.fillStyle = "#000000";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = "#66fcf1";
     ctx.font = "16px -apple-system, sans-serif";
-    //ctx.fillText("Wczytaj plik audio", 20, 30);
 
     fetch('/api/status')
         .then(response => response.json())
