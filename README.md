@@ -45,7 +45,7 @@ pytest -q
 - `static/` — zasoby frontendowe,
 - `templates/` — szablon interfejsu,
 - `tests/` — testy jednostkowe,
+- `index.html` - szablon widoku użytkownika.
 
-## Uwagi
 
-Aplikacja jest zaprojektowana do pracy z sygnałami audio w formacie WAV i wspiera detekcję niepożądanych składowych częstotliwościowych z możliwością ręcznej korekty parametrów filtracji.
+Aplikacja jest zaprojektowana do pracy z plikami audio w formacie WAV i wspiera detekcję niepożądanych składowych częstotliwościowych z możliwością ręcznej korekty parametrów filtracji.
