@@ -1,22 +1,20 @@
 # Aplikacja do automatycznej detekcji i tłumienia rezonansów w plikach WAV
 
-Aplikacja desktopowa do analizy i usuwania wąskopasmowych rezonansów z plików WAV.
-
 ## Funkcje
 
 - wczytywanie pliku WAV,
 - analiza widma w dziedzinie częstotliwości,
 - wykrywanie pików rezonansowych z progiem dynamicznym,
 - porównanie trybów okienkowania STFT,
-- filtracja notch IIR z kontrolą Q i tłumienia,
+- filtracja notch IIR z kontrolą tłumienia i Q,
 - zapis wyniku do pliku WAV,
-- eksport wyników do CSV,
-- raport skuteczności filtrowania.
+- zapis wyników do plików CSV,
+- raport filtrowania.
 
 ## Instalacja
 
 ```bash
-cd <lokalizacja_katalogu_projektu>
+cd <lokalizacja__projektu>
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -25,7 +23,7 @@ pip install -r requirements.txt
 ## Uruchomienie
 
 ```bash
-cd <lokalizacja_katalogu_projektu>
+cd <lokalizacja_projektu>
 source .venv/bin/activate
 python3 app.py
 ```
@@ -33,18 +31,18 @@ python3 app.py
 ## Testy
 
 ```bash
-cd <NAZWA_KATALOGU_PROJEKTU>
+cd <lokalizacja_projektu>
 pytest -q
 ```
 
 ## Struktura projektu
 
-- `app.py` — punkt wejścia aplikacji,
-- `dsp/analyzer.py` — analiza widma i wykrywanie pików,
-- `dsp/filter.py` — filtr notch IIR,
-- `static/` — zasoby frontendowe,
+- `app.py` — główny plik,
+- `dsp/analyzer.py` — analiza widmowa i wykrywanie pików,
+- `dsp/filter.py` — filtracja notch IIR,
+- `static/` — frontend,
 - `templates/index.html` — szablon widoku użytkownika,
 - `tests/` — testy jednostkowe.
 
 
-Aplikacja jest zaprojektowana do pracy z plikami audio w formacie WAV i wspiera detekcję niepożądanych składowych częstotliwościowych z możliwością ręcznej korekty parametrów filtracji.
+Aplikacja jest narzędziem zaprojektowanym do pracy z plikami audio w bezstratnym formacie WAV. Aplikacja umożliwia detekcję niepożądanych składowych częstotliwościowych z możliwością ręcznego strojenia parametrów filtracji.
